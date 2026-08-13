@@ -1,0 +1,8 @@
+*.class
+*.log
+*.ctxt
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+*.docx
