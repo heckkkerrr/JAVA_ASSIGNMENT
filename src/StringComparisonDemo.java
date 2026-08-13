@@ -1,0 +1,8 @@
+public class StringComparisonDemo {
+    public static void main(String[] args) {
+        String s1 = "Java";
+        String s2 = new String("Java");
+        System.out.println("Using == operator: " + (s1 == s2));
+        System.out.println("Using equals(): " + s1.equals(s2));
+    }
+}
